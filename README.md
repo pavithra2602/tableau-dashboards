@@ -6,4 +6,4 @@
 
 Dataset: `data/bi_ready_sales.csv` (5,000 orders joined with customer details).
 
-**Author:** Pavithra Menon · pavithramenon2002@gmail.com
+**Author:** Pavithra Menon · pavithramenon2002@gmail.coms
